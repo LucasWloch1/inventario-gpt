@@ -1,0 +1,451 @@
+{
+  "categorias": [
+    "mesa mediana Ø90 blanco",
+    "mesa mediana Ø90 negro",
+    "mesa mediana Ø90 vidrio",
+
+    "mesa alta blanco",
+    "mesa alta negro",
+    "mesa alta vidrio",
+
+    "mesa mediana vidrio",
+    "mesa mediana blanco",
+    "mesa mediana negro",
+
+    "mesa 50x50 blanco",
+    "mesa 50x50 negro",
+    "mesa 50x50 vidrio",
+
+    "mesa 60x60 blanco",
+    "mesa 60x60 negro",
+    "mesa 60x60 vidrio",
+
+    "mesa 60x80 blanco",
+    "mesa 60x80 negro",
+    "mesa 60x80 vidrio",
+
+    "mesa faster blanco",
+    "mesa faster negro",
+    "mesa faster vidrio",
+
+    "mesa barcelona redonda blanco",
+    "mesa barcelona redonda negro",
+    "mesa barcelona redonda vidrio",
+
+    "mesa barcelona 60x80 blanco",
+    "mesa barcelona 60x80 negro",
+    "mesa barcelona 60x80 vidrio",
+    
+    "mesa bombo blanco",
+    "mesa bombo negro",
+
+    "mesa ratona redonda blanco",
+    "mesa ratona redonda negro",
+
+    "mesa nordica blanco",
+    "mesa nordica negro",
+    "mesa alta nordica 60x60",
+
+    "mesa eames blanco",
+    "mesa eames negro",
+
+    "mesa ratona gerbasoni blanco",
+    "mesa ratona gerbasoni negro",
+
+    "mesa ratona YPF",
+    
+    "mesa ratona Tulum",
+    
+    
+    "escritorio 150 blanco",
+    "escritorio 150 negro",
+    "escritorio 120 blanco",
+    "escritorio 120 negro",
+
+
+    "sillon LC 3x2  blanco",
+    "sillon LC 3x2  negro",
+    "sillon LC 3x1  blanco",
+    "sillon LC 3x1  negro",
+
+    "sillon LC 2x1  blanco",
+    "sillon LC 2x1  negro",
+    "sillon LC 2x2  blanco",
+    "sillon LC 2x2  negro",
+    "sillon LC 2x3  blanco",
+    "sillon LC 2x3  negro",
+
+    "sillon paulin blanco",
+    "sillon paulin negro",
+    "sillon paulin gris",
+    
+    "sillon YPF blanco",
+    "sillon YPF negro",
+
+    "butacon con apoyabrazos blanco",
+    "butacon con apoyabrazos negro",
+    "butacon doble blanco",
+    "butacon doble negro",
+
+    "sillon AD blanco",
+    "sillon AD negro",
+    "sillon AD Doble blanco",
+    "sillon AD Doble negro",
+    
+    "Puff 50x50 blanco",
+    "Puff 50x50 negro",
+    "Puff 100x50 blanco",
+    "Puff 100x50 negro",
+    "Puffitos blanco",
+    "Puffitos negro",
+
+    "sillon gerbasoni blanco",
+    "sillon gerbasoni negro",
+    "sillon Tulum",
+    "sillon Eames blanco",
+    "sillon Eames negro",
+
+    "sillon YPF",
+    "sillon frida",
+    "sillon WEF",
+
+    
+    "silla Brno blanco",
+    "silla Brno negro",
+    
+    "silla jackobsen blanco",
+    "silla jackobsen negro",
+    
+    "silla jody blanco",
+    "silla jody negro",
+    
+    "silla paris blanco",
+    "silla paris negro",
+    
+    "silla Eames blanco",
+    "silla Eames negro",
+    
+    "silla Smile blanco",
+    "silla Smile negro",
+    
+    "silla ejecutiva blanco",
+    "silla ejecutiva negro",
+    
+    "silla bertoia blanco",
+    "silla bertoia negro",
+    
+    "silla tulum blanco",
+    "silla tulum negro",
+
+
+    "banqueta Araña blanco",
+    "banqueta Araña negro",
+
+    "banqueta Lem blanco",
+    "banqueta Lem negro",
+    
+    "banqueta z blanco",
+    "banqueta z negro",
+
+    "banqueta curvi blanco",
+    "banqueta curvi negro",
+    
+    "banqueta Bombo blanco",
+    "banqueta Bombo negro",
+    
+    "banqueta Tulum blanco",
+    "banqueta Tulum negro",
+    
+    "banqueta Jody blanco",
+    "banqueta Jody negro",
+    
+    "banqueta Bertoia blanco",
+    "banqueta Bertoia negro",
+    
+    "banqueta eames blanco",
+    "banqueta eames negro",
+    
+    "banqueta Milowood blanco",
+    "banqueta Milowood negro",
+
+    "banqueta Tolix blanco",
+    "banqueta Tolix negro",
+
+    "cafetera",
+    "dispenser",
+    "bidones",
+    "guardado",
+    "guardado negro",
+    "perchero de pie",
+    "perchero trineo",
+    "matafuegos",
+    "portafolletos",
+    "microondas",
+    "cesto",
+    "Tacho de basura",
+    "pava electrica",
+    "horno electrico",
+    
+    "estanteria plafo",
+    "estanteria metálica",
+    "estanteria en deposito",
+    
+    "heladera bajo mesada",
+    "heladera bajo mesada vista",
+    "heladera exibidora",
+    "heladera con freezer",
+    "heladera familiar",
+    "frigobar",
+
+
+    "TV 40",
+    "TV 40 vertical",
+    "TV 43",
+    "TV 43 vertical",
+    "TV 49",
+    "TV 49 vertical",
+    "TV 50",
+    "TV 50 vertical",
+    "TV 55",
+    "TV 55 vertical",
+    "TV 55 touch",
+    "TV 60",
+    "TV 60 vertical",
+    "TV 65",
+    "TV 65 vertical",
+    "TV 70",
+    "TV 70 vertical",
+    "TV 75",
+    "TV 75 vertical",
+    "TV 80",
+    "TV 80 vertical",
+    "TV 85",
+    "TV 85 vertical",
+    "TV 98",
+    "TV 98 vertical"
+  ],
+  "grupos": {
+    "MESAS": [
+      "mesa mediana Ø90 blanco",
+    "mesa mediana Ø90 negro",
+    "mesa mediana Ø90 vidrio",
+
+    "mesa alta blanco",
+    "mesa alta negro",
+    "mesa alta vidrio",
+
+    "mesa mediana vidrio",
+    "mesa mediana blanco",
+    "mesa mediana negro",
+
+    "mesa 50x50 blanco",
+    "mesa 50x50 negro",
+    "mesa 50x50 vidrio",
+
+    "mesa 60x60 blanco",
+    "mesa 60x60 negro",
+    "mesa 60x60 vidrio",
+
+    "mesa 60x80 blanco",
+    "mesa 60x80 negro",
+    "mesa 60x80 vidrio",
+
+    "mesa faster blanco",
+    "mesa faster negro",
+    "mesa faster vidrio",
+
+    "mesa barcelona redonda blanco",
+    "mesa barcelona redonda negro",
+    "mesa barcelona redonda vidrio",
+
+    "mesa barcelona 60x80 blanco",
+    "mesa barcelona 60x80 negro",
+    "mesa barcelona 60x80 vidrio",
+    
+    "mesa bombo blanco",
+    "mesa bombo negro",
+
+    "mesa ratona redonda blanco",
+    "mesa ratona redonda negro",
+
+    "mesa nordica blanco",
+    "mesa nordica negro",
+    "mesa alta nordica 60x60",
+
+    "mesa Eames blanco",
+    "mesa Eames negro",
+
+    "mesa ratona gerbasoni blanco",
+    "mesa ratona gerbasoni negro",
+
+    "mesa ratona YPF",
+    "mesa ratona Tulum",
+    
+    "escritorio 150 blanco",
+    "escritorio 150 negro",
+    "escritorio 120 blanco",
+    "escritorio 120 negro"
+    ],
+    "SILLONES": [
+    "sillon LC 3x2  blanco",
+    "sillon LC 3x2  negro",
+    "sillon LC 3x1  blanco",
+    "sillon LC 3x1  negro",
+
+    "sillon LC 2x1  blanco",
+    "sillon LC 2x1  negro",
+    "sillon LC 2x2  blanco",
+    "sillon LC 2x2  negro",
+    "sillon LC 2x3  blanco",
+    "sillon LC 2x3  negro",
+
+    "sillon paulin blanco",
+    "sillon paulin negro",
+    "sillon paulin gris",
+    
+    "sillon YPF",
+    "sillon frida",
+    "sillon WEF",
+
+    "butacon con apoyabrazos blanco",
+    "butacon con apoyabrazos negro",
+    "butacon doble blanco",
+    "butacon doble negro",
+
+    "sillon AD blanco",
+    "sillon AD negro",
+    "sillon AD Doble blanco",
+    "sillon AD Doble negro",
+    
+    "Puff 50x50 blanco",
+    "Puff 50x50 negro",
+    "Puff 100x50 blanco",
+    "Puff 100x50 negro",
+    "Puffitos blanco",
+    "Puffitos negro",
+
+    "sillon gerbasoni blanco",
+    "sillon gerbasoni negro",
+    "sillon Tulum",
+    "sillon Eames blanco",
+    "sillon Eames negro"
+
+    ],
+    "SILLAS": [
+      "silla Brno blanco",
+    "silla Brno negro",
+    
+    "silla jackobsen blanco",
+    "silla jackobsen negro",
+    
+    "silla jody blanco",
+    "silla jody negro",
+    
+    "silla paris blanco",
+    "silla paris negro",
+    
+    "silla Eames blanco",
+    "silla Eames negro",
+    
+    "silla Smile blanco",
+    "silla Smile negro",
+    
+    "silla ejecutiva blanco",
+    "silla ejecutiva negro",
+    
+    "silla bertoia blanco",
+    "silla bertoia negro",
+    
+    "silla tulum blanco",
+    "silla tulum negro"
+    ],
+    "BANQUETAS": [
+      "banqueta Araña blanco",
+    "banqueta Araña negro",
+
+    "banqueta Lem blanco",
+    "banqueta Lem negro",
+    
+    "banqueta z blanco",
+    "banqueta z negro",
+
+    "banqueta curvi blanco",
+    "banqueta curvi negro",
+    
+    "banqueta Bombo blanco",
+    "banqueta Bombo negro",
+    
+    "banqueta Tulum blanco",
+    "banqueta Tulum negro",
+    
+    "banqueta Jody blanco",
+    "banqueta Jody negro",
+    
+    "banqueta Bertoia blanco",
+    "banqueta Bertoia negro",
+    
+    "banqueta eames blanco",
+    "banqueta eames negro",
+    
+    "banqueta Milowood blanco",
+    "banqueta Milowood negro",
+
+    "banqueta Tolix blanco",
+    "banqueta Tolix negro"
+    ],
+    "EXTRAS": [
+      "cafetera",
+    "dispenser",
+    "bidones",
+    "guardado",
+    "guardado negro",
+    "perchero de pie",
+    "perchero trineo",
+    "matafuegos",
+    "portafolletos",
+    "microondas",
+    "cesto",
+    "Tacho de basura",
+    "pava electrica",
+    "horno electrico",
+
+    "estanteria plafo",
+    "estanteria metálica",
+    "estanteria en deposito",
+
+    "heladera bajo mesada",
+    "heladera bajo mesada vista",
+    "heladera exibidora",
+    "heladera con freezer",
+    "heladera familiar",
+    "frigobar"
+    ],
+    "EQUIPOS (TELEVISORES)": [
+    "TV 40",
+    "TV 40 vertical",
+    "TV 43",
+    "TV 43 vertical",
+    "TV 49",
+    "TV 49 vertical",
+    "TV 50",
+    "TV 50 vertical",
+    "TV 55",
+    "TV 55 vertical",
+    "TV 55 touch",
+    "TV 60",
+    "TV 60 vertical",
+    "TV 65",
+    "TV 65 vertical",
+    "TV 70",
+    "TV 70 vertical",
+    "TV 75",
+    "TV 75 vertical",
+    "TV 80",
+    "TV 80 vertical",
+    "TV 85",
+    "TV 85 vertical",
+    "TV 98",
+    "TV 98 vertical"
+    ]
+  }
+}
